@@ -1,6 +1,6 @@
 # Badge Artifacts
 
-This folder will contain the post-class handouts and resources for Scouts.
+This folder contains the post-class handouts and resources for Scouts.
 
 Artifacts to be added:
 - Final deck PDF
